@@ -1,5 +1,14 @@
 
 
-// let personName = 55
+const isLoggedIn = true
 
-// console.log(personName)
+if(isLoggedIn)
+{
+    let pname = 'Manish'
+    console.log(pname)
+}
+
+
+//const colors = ['red', ' blue', 'yellow']
+
+
