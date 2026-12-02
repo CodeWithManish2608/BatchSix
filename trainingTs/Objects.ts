@@ -1,15 +1,15 @@
 
 
 const users = {
-    name: 'John',
+    PersoName: 'John',
     age: 30,
     isloggedIn: true
 }
 
-const user2 = 'Ross'
-users.name = user2
+const { PersoName, age, isloggedIn } = users;  //destructuring Object
 
-console.log(users.name)
+
+console.log(PersoName)
 
 console.log(users.age)
 
