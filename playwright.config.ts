@@ -24,7 +24,9 @@ export default defineConfig({
     launchOptions:{
       slowMo:2000
     },
-    headless: false
+    headless: false,
+    screenshot: 'on',
+    video: 'on'
   },
 
   /* Configure projects for major browsers */
