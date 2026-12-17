@@ -4,7 +4,7 @@ import{test as base, expect}from '@playwright/test'
 type Myfixture = {
     auth : any;
 }
-
+//pw -> test and page and what we have auth and testCase
 export const testCase = base.extend<Myfixture>({
     auth: async ({page}, use)=>
     {
@@ -21,6 +21,8 @@ export const testCase = base.extend<Myfixture>({
         await page.getByText('Sign In', {exact: true}).click()
 
         await use(page)
+
+        //optional cleanup
     }
 
 })
